@@ -11,11 +11,14 @@
   "UserID_1": {
     "Username": "user1",
     "Email": "user1@example.com",
+    "Password": "hashed_password_1",
+
     // ...
   },
   "UserID_2": {
     "Username": "user2",
     "Email": "user2@example.com",
+    "Password": "hashed_password_2",
     // ...
   }
   // More user data...
