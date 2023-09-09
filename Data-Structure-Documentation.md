@@ -1,6 +1,10 @@
-### Example Data
 
-#### User Table
+```markdown
+# Data Structure Documentation
+
+## Example Data
+
+### User Table
 
 ```json
 {
@@ -16,9 +20,11 @@
   }
   // More user data...
 }
+```
 
-#### Post Table
+### Post Table
 
+```json
 {
   "PostID_1": {
     "UserID": "UserID_1",
@@ -36,8 +42,11 @@
   }
   // More post data...
 }
+```
 
-#### Vote Table
+### Vote Table
+
+```json
 {
   "VoteID_1": {
     "PostID": "PostID_1",
@@ -55,9 +64,11 @@
   }
   // More vote data...
 }
+```
 
-#### Comment Table
+### Comment Table
 
+```json
 {
   "CommentID_1": {
     "PostID": "PostID_1",
@@ -75,5 +86,5 @@
   }
   // More comment data...
 }
-
+```
 
