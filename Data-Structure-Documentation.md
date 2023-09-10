@@ -47,26 +47,74 @@
 }
 ```
 
-### Vote Table
+### Options Table
 
 ```json
 {
-  "VoteID_1": {
-    "PostID": "PostID_1",
-    "UserID": "UserID_3",
-    "VoteType": "True",
-    "Timestamp": "2023-09-09T12:15:00Z",
-    // ...
+  "OptionID_1": {
+    "QuestionID": "QuestionID_1",
+    "OptionText": "cat",
+    "VotesCount": 6,
+    "UserVotes": [
+      "UserID_3",   // UserID_3 voted for this option
+      "UserID_4",   // UserID_4 voted for this option
+      "UserID_5",   // UserID_5 voted for this option
+      "UserID_6",   // UserID_6 voted for this option
+      "UserID_7",   // UserID_7 voted for this option
+      "UserID_8"    // UserID_8 voted for this option
+    ],
+    // Other option fields...
   },
-  "VoteID_2": {
-    "PostID": "PostID_1",
-    "UserID": "UserID_4",
-    "VoteType": "False",
-    "Timestamp": "2023-09-09T12:30:00Z",
-    // ...
-  }
-  // More vote data...
+  "OptionID_2": {
+    "QuestionID": "QuestionID_1",
+    "OptionText": "dog",
+    "VotesCount": 5,
+    "UserVotes": [
+      "UserID_9",   // UserID_9 voted for this option
+      "UserID_10",  // UserID_10 voted for this option
+      "UserID_11",  // UserID_11 voted for this option
+      "UserID_12",  // UserID_12 voted for this option
+      "UserID_13"   // UserID_13 voted for this option
+    ],
+    // Other option fields...
+  },
+  "OptionID_3": {
+    "QuestionID": "QuestionID_2",
+    "OptionText": "steak",
+    "VotesCount": 8,
+    "UserVotes": [
+      "UserID_3",   // UserID_3 voted for this option
+      "UserID_4",   // UserID_4 voted for this option
+      "UserID_6",   // UserID_6 voted for this option
+      "UserID_7",   // UserID_7 voted for this option
+      "UserID_8",   // UserID_8 voted for this option
+      "UserID_9",   // UserID_9 voted for this option
+      "UserID_10",  // UserID_10 voted for this option
+      "UserID_12"   // UserID_12 voted for this option
+    ],
+    // Other option fields...
+  },
+  "OptionID_4": {
+    "QuestionID": "QuestionID_2",
+    "OptionText": "vegetables",
+    "VotesCount": 12,
+    "UserVotes": [
+      "UserID_3",   // UserID_3 voted for this option
+      "UserID_5",   // UserID_5 voted for this option
+      "UserID_6",   // UserID_6 voted for this option
+      "UserID_7",   // UserID_7 voted for this option
+      "UserID_8",   // UserID_8 voted for this option
+      "UserID_9",   // UserID_9 voted for this option
+      "UserID_10",  // UserID_10 voted for this option
+      "UserID_11",  // UserID_11 voted for this option
+      "UserID_12",  // UserID_12 voted for this option
+      "UserID_13"   // UserID_13 voted for this option
+    ],
+    // Other option fields...
+  },
+  // More option data...
 }
+
 ```
 
 ### Comment Table
