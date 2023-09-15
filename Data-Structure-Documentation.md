@@ -93,7 +93,6 @@
   "optionId1": {
     "questionId": "QuestionID_1",
     "optionText": "cat",
-    "votesCount": 3,
     "userVotes": [
       "UserID_3",   // UserID_3 voted for this option
       "UserID_4",   // UserID_4 voted for this option
@@ -103,7 +102,6 @@
   "optionId2": {
     "questionId": "QuestionID_1",
     "optionText": "dog",
-    "votesCount": 2,
     "userVotes": [
       "UserID_9",   // UserID_9 voted for this option
       "UserID_10"   // UserID_10 voted for this option
@@ -112,7 +110,6 @@
   "optionId3": {
     "questionId": "QuestionID_2",
     "optionText": "steak",
-    "votesCount": 3,
     "userVotes": [
       "UserID_6",   // UserID_6 voted for this option
       "UserID_7",   // UserID_7 voted for this option
@@ -122,7 +119,6 @@
   "optionId4": {
     "questionId": "QuestionID_2",
     "optionText": "vegetables",
-    "votesCount": 2,
     "userVotes": [
       "UserID_3",   // UserID_3 voted for this option
       "UserID_5"    // UserID_5 voted for this option
@@ -131,13 +127,11 @@
   "optionId5": {
     "questionId": "QuestionID_2",
     "optionText": "pizza",
-    "votesCount": 0,
     "userVotes": []
   },
   "optionId6": {
     "questionId": "QuestionID_2",
     "optionText": "sushi",
-    "votesCount": 0,
     "userVotes": []
   }
   // Add more options as needed...
