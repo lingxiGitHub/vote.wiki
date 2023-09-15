@@ -94,34 +94,34 @@
     "postId": "postId1",
     "optionText": "cat",
     "userVotes": [
-      "UserID_3",   // UserID_3 voted for this option
-      "UserID_4",   // UserID_4 voted for this option
-      "UserID_5"    // UserID_5 voted for this option
+      "userId3",   // userId3 voted for this option
+      "userId4",   // userId4 voted for this option
+      "userId5"    // userId5 voted for this option
     ]
   },
   "optionId2": {
     "postId": "postId1",
     "optionText": "dog",
     "userVotes": [
-      "UserID_9",   // UserID_9 voted for this option
-      "UserID_10"   // UserID_10 voted for this option
+      "userId9",   // userId9 voted for this option
+      "userId10"   // userId10 voted for this option
     ]
   },
   "optionId3": {
     "postId": "postId2",
     "optionText": "steak",
     "userVotes": [
-      "UserID_6",   // UserID_6 voted for this option
-      "UserID_7",   // UserID_7 voted for this option
-      "UserID_8"    // UserID_8 voted for this option
+      "userId6",   // userId6 voted for this option
+      "userId7",   // userId7 voted for this option
+      "userId8"    // userId8 voted for this option
     ]
   },
   "optionId4": {
     "postId": "postId2",
     "optionText": "vegetables",
     "userVotes": [
-      "UserID_3",   // UserID_3 voted for this option
-      "UserID_5"    // UserID_5 voted for this option
+      "userId3",   // userId3 voted for this option
+      "userId5"    // userId5 voted for this option
     ]
   },
   "optionId5": {
@@ -136,8 +136,6 @@
   }
   // Add more options as needed...
 }
-
-
 
 
 ```
