@@ -67,80 +67,82 @@
 
 ```json
 {
-  "PostID_1": {
-    "UserID": "UserID_1",
-    "Title": "Should I adopt a cat or a dog?",
-    "Content": "I'm torn between adopting a cat or a dog as my new pet.",
-    "Timestamp": "2023-09-09T12:00:00Z",
+  "postId1": {
+    "userId": "UserID_1",
+    "title": "Should I adopt a cat or a dog?",
+    "content": "I'm torn between adopting a cat or a dog as my new pet.",
+    "timestamp": "2023-09-09T12:00:00Z"
     // ...
   },
-  "PostID_2": {
-    "UserID": "UserID_2",
-    "Title": "Should I cook steak or vegetables for dinner?",
-    "Content": "I'm trying to decide what to make for dinner tonight...",
-    "Timestamp": "2023-09-09T13:00:00Z",
+  "postId2": {
+    "userId": "UserID_2",
+    "title": "Should I cook steak or vegetables for dinner?",
+    "content": "I'm trying to decide what to make for dinner tonight...",
+    "timestamp": "2023-09-09T13:00:00Z"
     // ...
   }
   // More post data...
 }
+
 ```
 
 ### Options Table
 
 ```json
 {
-  "OptionID_1": {
-    "QuestionID": "QuestionID_1",
-    "OptionText": "cat",
-    "VotesCount": 3,
-    "UserVotes": [
+  "optionId1": {
+    "questionId": "QuestionID_1",
+    "optionText": "cat",
+    "votesCount": 3,
+    "userVotes": [
       "UserID_3",   // UserID_3 voted for this option
       "UserID_4",   // UserID_4 voted for this option
       "UserID_5"    // UserID_5 voted for this option
     ]
   },
-  "OptionID_2": {
-    "QuestionID": "QuestionID_1",
-    "OptionText": "dog",
-    "VotesCount": 2,
-    "UserVotes": [
+  "optionId2": {
+    "questionId": "QuestionID_1",
+    "optionText": "dog",
+    "votesCount": 2,
+    "userVotes": [
       "UserID_9",   // UserID_9 voted for this option
       "UserID_10"   // UserID_10 voted for this option
     ]
   },
-  "OptionID_3": {
-    "QuestionID": "QuestionID_2",
-    "OptionText": "steak",
-    "VotesCount": 3,
-    "UserVotes": [
+  "optionId3": {
+    "questionId": "QuestionID_2",
+    "optionText": "steak",
+    "votesCount": 3,
+    "userVotes": [
       "UserID_6",   // UserID_6 voted for this option
       "UserID_7",   // UserID_7 voted for this option
       "UserID_8"    // UserID_8 voted for this option
     ]
   },
-  "OptionID_4": {
-    "QuestionID": "QuestionID_2",
-    "OptionText": "vegetables",
-    "VotesCount": 2,
-    "UserVotes": [
+  "optionId4": {
+    "questionId": "QuestionID_2",
+    "optionText": "vegetables",
+    "votesCount": 2,
+    "userVotes": [
       "UserID_3",   // UserID_3 voted for this option
       "UserID_5"    // UserID_5 voted for this option
     ]
   },
-  "OptionID_5": {
-    "QuestionID": "QuestionID_2",
-    "OptionText": "pizza",
-    "VotesCount": 0,
-    "UserVotes": []
+  "optionId5": {
+    "questionId": "QuestionID_2",
+    "optionText": "pizza",
+    "votesCount": 0,
+    "userVotes": []
   },
-  "OptionID_6": {
-    "QuestionID": "QuestionID_2",
-    "OptionText": "sushi",
-    "VotesCount": 0,
-    "UserVotes": []
+  "optionId6": {
+    "questionId": "QuestionID_2",
+    "optionText": "sushi",
+    "votesCount": 0,
+    "userVotes": []
   }
   // Add more options as needed...
 }
+
 
 
 ```
@@ -149,32 +151,33 @@
 
 ```json
 {
-  "CommentID_1": {
-    "PostID": "PostID_1",
-    "UserID": "UserID_5",
-    "Content": "I think a cat would be a great choice...",
-    "Timestamp": "2023-09-09T12:45:00Z"
+  "commentId1": {
+    "postId": "PostID_1",
+    "userId": "UserID_5",
+    "content": "I think a cat would be a great choice...",
+    "timestamp": "2023-09-09T12:45:00Z"
   },
-  "CommentID_2": {
-    "PostID": "PostID_1",
-    "UserID": "UserID_6",
-    "Content": "Dogs are loyal companions...",
-    "Timestamp": "2023-09-09T13:00:00Z"
+  "commentId2": {
+    "postId": "PostID_1",
+    "userId": "UserID_6",
+    "content": "Dogs are loyal companions...",
+    "timestamp": "2023-09-09T13:00:00Z"
   },
-  "CommentID_3": {
-    "PostID": "PostID_2",
-    "UserID": "UserID_7",
-    "Content": "I prefer pizza for dinner!",
-    "Timestamp": "2023-09-10T14:30:00Z"
+  "commentId3": {
+    "postId": "PostID_2",
+    "userId": "UserID_7",
+    "content": "I prefer pizza for dinner!",
+    "timestamp": "2023-09-10T14:30:00Z"
   },
-  "CommentID_4": {
-    "PostID": "PostID_2",
-    "UserID": "UserID_8",
-    "Content": "Sushi is a great choice too!",
-    "Timestamp": "2023-09-10T15:15:00Z"
+  "commentId4": {
+    "postId": "PostID_2",
+    "userId": "UserID_8",
+    "content": "Sushi is a great choice too!",
+    "timestamp": "2023-09-10T15:15:00Z"
   }
   // More comment data...
 }
+
 
 ```
 
