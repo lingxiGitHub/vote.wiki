@@ -145,26 +145,26 @@
 ```json
 {
   "commentId1": {
-    "postId": "PostID_1",
-    "userId": "UserID_5",
+    "postId": "postId1",
+    "userId": "userId5",
     "content": "I think a cat would be a great choice...",
     "timestamp": "2023-09-09T12:45:00Z"
   },
   "commentId2": {
-    "postId": "PostID_1",
-    "userId": "UserID_6",
+    "postId": "postId1",
+    "userId": "userId6",
     "content": "Dogs are loyal companions...",
     "timestamp": "2023-09-09T13:00:00Z"
   },
   "commentId3": {
-    "postId": "PostID_2",
-    "userId": "UserID_7",
+    "postId": "postId2",
+    "userId": "userId7",
     "content": "I prefer pizza for dinner!",
     "timestamp": "2023-09-10T14:30:00Z"
   },
   "commentId4": {
-    "postId": "PostID_2",
-    "userId": "UserID_8",
+    "postId": "postId2",
+    "userId": "userId8",
     "content": "Sushi is a great choice too!",
     "timestamp": "2023-09-10T15:15:00Z"
   }
