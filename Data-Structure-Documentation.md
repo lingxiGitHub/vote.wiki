@@ -8,57 +8,58 @@
 
 ```json
 {
-  "UserID_1": {
-    "Username": "user1",
-    "Email": "user1@example.com",
-    "Password": "password1"
+  "userId1": {
+    "username": "user1",
+    "email": "user1@example.com",
+    "password": "password1"
   },
-  "UserID_2": {
-    "Username": "user2",
-    "Email": "user2@example.com",
-    "Password": "password2"
+  "userId2": {
+    "username": "user2",
+    "email": "user2@example.com",
+    "password": "password2"
   },
-  "UserID_3": {
-    "Username": "user3",
-    "Email": "user3@example.com",
-    "Password": "password3"
+  "userId3": {
+    "username": "user3",
+    "email": "user3@example.com",
+    "password": "password3"
   },
-  "UserID_4": {
-    "Username": "user4",
-    "Email": "user4@example.com",
-    "Password": "password4"
+  "userId4": {
+    "username": "user4",
+    "email": "user4@example.com",
+    "password": "password4"
   },
-  "UserID_5": {
-    "Username": "user5",
-    "Email": "user5@example.com",
-    "Password": "password5"
+  "userId5": {
+    "username": "user5",
+    "email": "user5@example.com",
+    "password": "password5"
   },
-  "UserID_6": {
-    "Username": "user6",
-    "Email": "user6@example.com",
-    "Password": "password6"
+  "userId6": {
+    "username": "user6",
+    "email": "user6@example.com",
+    "password": "password6"
   },
-  "UserID_7": {
-    "Username": "user7",
-    "Email": "user7@example.com",
-    "Password": "password7"
+  "userId7": {
+    "username": "user7",
+    "email": "user7@example.com",
+    "password": "password7"
   },
-  "UserID_8": {
-    "Username": "user8",
-    "Email": "user8@example.com",
-    "Password": "password8"
+  "userId8": {
+    "username": "user8",
+    "email": "user8@example.com",
+    "password": "password8"
   },
-  "UserID_9": {
-    "Username": "user9",
-    "Email": "user9@example.com",
-    "Password": "password9"
+  "userId9": {
+    "username": "user9",
+    "email": "user9@example.com",
+    "password": "password9"
   },
-  "UserID_10": {
-    "Username": "user10",
-    "Email": "user10@example.com",
-    "Password": "password10"
+  "userId10": {
+    "username": "user10",
+    "email": "user10@example.com",
+    "password": "password10"
   }
 }
+
 
 ```
 
