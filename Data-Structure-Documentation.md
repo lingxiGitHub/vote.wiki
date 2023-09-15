@@ -91,7 +91,7 @@
 ```json
 {
   "optionId1": {
-    "postId": "QuestionID_1",
+    "postId": "postId1",
     "optionText": "cat",
     "userVotes": [
       "UserID_3",   // UserID_3 voted for this option
@@ -100,7 +100,7 @@
     ]
   },
   "optionId2": {
-    "postId": "QuestionID_1",
+    "postId": "postId1",
     "optionText": "dog",
     "userVotes": [
       "UserID_9",   // UserID_9 voted for this option
@@ -108,7 +108,7 @@
     ]
   },
   "optionId3": {
-    "postId": "QuestionID_2",
+    "postId": "postId2",
     "optionText": "steak",
     "userVotes": [
       "UserID_6",   // UserID_6 voted for this option
@@ -117,7 +117,7 @@
     ]
   },
   "optionId4": {
-    "postId": "QuestionID_2",
+    "postId": "postId2",
     "optionText": "vegetables",
     "userVotes": [
       "UserID_3",   // UserID_3 voted for this option
@@ -125,17 +125,18 @@
     ]
   },
   "optionId5": {
-    "postId": "QuestionID_2",
+    "postId": "postId2",
     "optionText": "pizza",
     "userVotes": []
   },
   "optionId6": {
-    "postId": "QuestionID_2",
+    "postId": "postId2",
     "optionText": "sushi",
     "userVotes": []
   }
   // Add more options as needed...
 }
+
 
 
 
